@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KM Beauty | Wig Installs & Customization</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* [Insert the full CSS block from the previous response here to ensure the page renders correctly] */
+        :root {
+            --primary-color: #000000;
+            --secondary-color: #f7e8ee; 
+            --accent-color: #a8794c; 
+            --text-light: #ffffff;
+            --text-dark: #333333;
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'Roboto', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--secondary-color);
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Header and Navigation */
+        .main-header {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-light);
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            margin-left: 25px;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        /* Hero Section for Detail Pages */
+        .detail-hero {
+            padding: 100px 5%;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('wigs_banner.jpg') center center/cover no-repeat;
+            text-align: center;
+            color: var(--text-light);
+        }
+        
+        .detail-hero h1 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        
+        .detail-hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        /* Pricing Grid Section */
+        .pricing-section {
+            padding: 80px 5%;
+            background-color: var(--secondary-color);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background-color: var(--text-light);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-card h3 {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .service-card .price {
+            font-size: 1.4rem;
+            color: var(--accent-color);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .service-card ul {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        
+        .service-card ul li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #eee;
+            color: var(--text-dark);
+            display: flex;
+            align-items: center;
+        }
+
+        .service-card ul li:last-child {
+            border-bottom: none;
+        }
+        
+        .service-card i {
+            margin-right: 10px;
+            color: var(--accent-color);
+        }
+
+        .book-btn {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+            border-radius: 4px;
+        }
+        
+        .book-btn:hover {
+            background-color: var(--accent-color);
+        }
+        
+        .section-heading {
+            font-family: var(--font-display);
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 60px;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Footer (Use previous response styles) */
+        .main-footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 50px 5% 20px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .footer-col {
+            width: 25%;
+            min-width: 200px;
+            margin-bottom: 30px;
+        }
+        
+        .col-title {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+            font-weight: 700;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #aaa;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .contact-info {
+            margin-top: 20px;
+            line-height: 1.8;
+            font-size: 0.9rem;
+        }
+        
+        .newsletter input[type="email"] {
+            padding: 10px;
+            width: 80%;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 4px;
+        }
+
+        .newsletter button {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            border: none;
+            padding: 10px 15px;
+            font-weight: 700;
+            cursor: pointer;
+            width: 80%;
+            border-radius: 4px;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+        }
+
+        .social-icons i {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            font-size: 0.8rem;
+            color: #aaa;
+        }
+        
+        /* Responsive adjustments for this page */
+        @media (max-width: 900px) {
+            .detail-hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+    </head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">KM BEAUTY.</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="nails.html">Nail Art & Services</a>
+            <a href="makeup.html">Makeup & Styling</a>
+            <a href="jewelry.html">Jewelry Shop</a>
+            <a href="#contact">Book Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="detail-hero">
+            <h1>Flawless Lace. Seamless Install.</h1>
+            <p>Trust KM Beauty for perfect wig preparation, installation, and styling that guarantees a natural, long-lasting look. Your hair transformation starts here.</p>
+            <button class="book-btn">Schedule Wig Appointment</button>
+        </section>
+
+        <section class="pricing-section">
+            <h2 class="section-heading">Wig Services & Customization</h2>
+            <div class="pricing-grid">
+                
+                <div class="service-card">
+                    <h3>HD Lace Installation</h3>
+                    <p class="price">From R1,200</p>
+                    <ul>
+                        <li><i class="fas fa-lock"></i> Secure Braid Down & Cap Application</li>
+                        <li><i class="fas fa-magic"></i> Custom Bald Cap Method</li>
+                        <li><i class="fas fa-cut"></i> Lace Customization (Plucking, Tinting)</li>
+                        <li><i class="fas fa-spray-can"></i> Basic Silk Press or Curls Styling</li>
+                    </ul>
+                    <button class="book-btn">Book Install</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>Wig Revamp & Maintenance</h3>
+                    <p class="price">From R800</p>
+                    <ul>
+                        <li><i class="fas fa-wash"></i> Deep Cleaning & Conditioning</li>
+                        <li><i class="fas fa-tint"></i> Colour Correction or Re-coloring</li>
+                        <li><i class="fas fa-retweet"></i> Re-Glue/Re-Install Service</li>
+                        <li><i class="fas fa-scissors"></i> Trims & Layer Refinement</li>
+                    </ul>
+                    <button class="book-btn">Book Revamp</button>
+                </div>
+
+                <div class="service-card">
+                    <h3>Custom Wig Creation</h3>
+                    <p class="price">Quote Only</p>
+                    <ul>
+                        <li><i class="fas fa-ruler-combined"></i> Head Measurement & Consultation</li>
+                        <li><i class="fas fa-thread"></i> Wig Construction from Bundles</li>
+                        <li><i class="fas fa-microscope"></i> Full Customization & Pre-styling</li>
+                        <li><i class="fas fa-truck"></i> Ready-to-wear Shipping available</li>
+                    </ul>
+                    <button class="book-btn">Request Quote</button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="main-footer" id="contact">
+        <div class="footer-links">
+            <div class="footer-col">
+                <p class="col-title">CUSTOMER CARE</p>
+                <a href="#" id="shipping-toggle">Product Shipping Policy</a>
+                <div id="shipping-info" class="shipping-info hidden">
+                    <p><strong>Please note:</strong><br><strong>No returns 🚫 on services or custom products.</strong> Refer to our full policy for jewelry/wig returns.</p>
+                </div>
+                <a href="#">FAQs</a>
+                <a href="#">Contact Us</a>
+                <p class="contact-info">📞 KM Beauty Booking: <a href="tel:072 353 7901">0XX XXX XXXX</a></p>
+            </div>
+            <div class="footer-col">
+                <p class="col-title">COMPANY</p>
+                <a href="index.html#about-us">About KM</a>
+                <a href="#">Careers (Future)</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-col newsletter">
+                <p class="col-title">JOIN THE BEAUTY MAILING LIST</p>
+                <input type="email" placeholder="Enter your email address">
+                <button>SUBSCRIBE</button>
+                <div class="social-icons">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-tiktok"></i>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 KM BEAUTY. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById("shipping-toggle");
+        const info = document.getElementById("shipping-info");
+        toggle.addEventListener("click", function (e) {
+            e.preventDefault();
+            info.classList.toggle("hidden");
+        });
+    </script>
+</body>
+</html>

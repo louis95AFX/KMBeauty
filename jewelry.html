@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KM Beauty | Fine Jewelry Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* [Insert the full CSS block from the previous response here to ensure the page renders correctly] */
+        :root {
+            --primary-color: #000000;
+            --secondary-color: #f7e8ee; 
+            --accent-color: #a8794c; 
+            --text-light: #ffffff;
+            --text-dark: #333333;
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'Roboto', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--secondary-color);
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Header and Navigation */
+        .main-header {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-light);
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            margin-left: 25px;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+        
+        /* Hero Section for Detail Pages */
+        .detail-hero {
+            padding: 100px 5%;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('jewelry_banner.jpg') center center/cover no-repeat;
+            text-align: center;
+            color: var(--text-light);
+        }
+        
+        .detail-hero h1 {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        
+        .detail-hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        /* Product Grid Section (Similar to main page featured) */
+        .shop-section {
+            padding: 80px 5%;
+            background-color: var(--secondary-color);
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background-color: var(--text-light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .product-image {
+            height: 300px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+        
+        .product-image .product-img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover .product-image .product-img {
+            transform: scale(1.05);
+        }
+
+        .product-name {
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+
+        .product-price {
+            color: var(--accent-color);
+            font-weight: 700;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .buy-btn {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: 700;
+            transition: opacity 0.3s ease;
+            border-radius: 4px;
+        }
+
+        .buy-btn:hover {
+            opacity: 0.85;
+        }
+        
+        .section-heading {
+            font-family: var(--font-display);
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 60px;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Footer (Use previous response styles) */
+        .main-footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 50px 5% 20px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .footer-col {
+            width: 25%;
+            min-width: 200px;
+            margin-bottom: 30px;
+        }
+        
+        .col-title {
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+            font-weight: 700;
+        }
+
+        .footer-col a {
+            display: block;
+            color: #aaa;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .contact-info {
+            margin-top: 20px;
+            line-height: 1.8;
+            font-size: 0.9rem;
+        }
+        
+        .newsletter input[type="email"] {
+            padding: 10px;
+            width: 80%;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 4px;
+        }
+
+        .newsletter button {
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            border: none;
+            padding: 10px 15px;
+            font-weight: 700;
+            cursor: pointer;
+            width: 80%;
+            border-radius: 4px;
+        }
+
+        .social-icons {
+            margin-top: 20px;
+        }
+
+        .social-icons i {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #333;
+            font-size: 0.8rem;
+            color: #aaa;
+        }
+        
+        /* Responsive adjustments for this page */
+        @media (max-width: 900px) {
+            .detail-hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+    </head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">KM BEAUTY.</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="nails.html">Nail Art & Services</a>
+            <a href="wigs.html">Wig Installs</a>
+            <a href="makeup.html">Makeup & Styling</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="detail-hero">
+            <h1>Elevate Your Look. Fine Jewelry Collection.</h1>
+            <p>Curated rings, necklaces, and earrings designed to complement your beauty and style. Shop exclusive pieces for the perfect finish.</p>
+            <button class="buy-btn">View All New Arrivals</button>
+        </section>
+
+        <section class="shop-section">
+            <h2 class="section-heading">Shop The Signature Pieces</h2>
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="item1.jpg" alt="Rose Gold Infinity Ring" class="product-img" />
+                    </div>
+                    <p class="product-name">Rose Gold Infinity Ring</p>
+                    <p class="product-price">R1,500</p>
+                    <button class="buy-btn">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="item2.jpg" alt="Dainty Pearl Drop Earrings" class="product-img" />
+                    </div>
+                    <p class="product-name">Dainty Pearl Drop Earrings</p>
+                    <p class="product-price">R950</p>
+                    <button class="buy-btn">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="item3 (2).jpg" alt="Chunky Link Chain Necklace" class="product-img" />
+                    </div>
+                    <p class="product-name">Chunky Link Chain Necklace</p>
+                    <p class="product-price">R2,100</p>
+                    <button class="buy-btn">Add to Cart</button>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="item4.jpg" alt="Minimalist Cuff Bracelet" class="product-img" />
+                    </div>
+                    <p class="product-name">Minimalist Cuff Bracelet</p>
+                    <p class="product-price">R1,200</p>
+                    <button class="buy-btn">Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="main-footer" id="contact">
+        <div class="footer-links">
+            <div class="footer-col">
+                <p class="col-title">CUSTOMER CARE</p>
+                <a href="#" id="shipping-toggle">Product Shipping Policy</a>
+                <div id="shipping-info" class="shipping-info hidden">
+                    <p><strong>Please note:</strong><br><strong>No returns 🚫 on services or custom products.</strong> Refer to our full policy for jewelry/wig returns.</p>
+                </div>
+                <a href="#">FAQs</a>
+                <a href="#">Contact Us</a>
+                <p class="contact-info">📞 KM Beauty Booking: <a href="tel:072 353 7901">0XX XXX XXXX</a></p>
+            </div>
+            <div class="footer-col">
+                <p class="col-title">COMPANY</p>
+                <a href="index.html#about-us">About KM</a>
+                <a href="#">Careers (Future)</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+            <div class="footer-col newsletter">
+                <p class="col-title">JOIN THE BEAUTY MAILING LIST</p>
+                <input type="email" placeholder="Enter your email address">
+                <button>SUBSCRIBE</button>
+                <div class="social-icons">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-tiktok"></i>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 KM BEAUTY. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const toggle = document.getElementById("shipping-toggle");
+        const info = document.getElementById("shipping-info");
+        toggle.addEventListener("click", function (e) {
+            e.preventDefault();
+            info.classList.toggle("hidden");
+        });
+    </script>
+</body>
+</html>
